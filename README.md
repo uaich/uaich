@@ -34,11 +34,11 @@
     <td width="66%" valign="top">
       <h3>👋 About Me</h3>
       <p>
-        Hi, I'm <b>Urjit Aich</b> — an undergraduate Computer Science student at <b>Purdue University</b> (Class of 2027), originally from <b>Denver, CO</b> 🏔️.
+        Hi, I'm <b>Urjit Aich</b>, an undergraduate Computer Science student at <b>Purdue University</b> (Class of 2027), originally from <b>Denver, CO</b> 🏔️.
       </p>
       <ul>
         <li>🔬 <b>Research &amp; AI:</b> Built automated RAG patent-extraction pipelines at <i>The Data Mine – Purdue University</i> and parallelized localized LLM workflows as a Research Assistant at <i>Purdue University</i>.</li>
-        <li>🛠️ <b>Full-Stack Engineering:</b> Building end-to-end systems with Next.js, TypeScript, FastAPI, Python, PostgreSQL, and Supabase — from university community platforms to enterprise document Q&amp;A harnesses.</li>
+        <li>🛠️ <b>Full-Stack Engineering:</b> Building end-to-end systems with Next.js, TypeScript, FastAPI, Python, PostgreSQL, and Supabase: from university community platforms to enterprise document Q&amp;A harnesses.</li>
         <li>📍 <b>From → Studying:</b> Denver, Colorado → West Lafayette, Indiana.</li>
         <li>📫 <b>Reach me at:</b> <a href="mailto:urjit.aich@gmail.com">urjit.aich@gmail.com</a> or on <a href="https://www.linkedin.com/in/urjitaich">LinkedIn</a>.</li>
       </ul>
@@ -63,7 +63,7 @@
 <table>
   <tr>
     <td width="100%" valign="top">
-      <b>🔬 Research Assistant — Purdue University</b><br />
+      <b>🔬 Research Assistant @ Purdue University</b><br />
       <sub><code>Jun 2025 – Nov 2025 · 6 mos</code> &nbsp;|&nbsp; West Lafayette, IN · On-site</sub>
       <ul>
         <li>Conducted a systematic literature review of <b>100+ research papers</b>, helping train and refine LLM outputs.</li>
@@ -75,7 +75,7 @@
   </tr>
   <tr>
     <td width="100%" valign="top">
-      <b>🤖 Machine Learning Researcher — The Data Mine · Purdue University</b> <sub><i>(Part-time)</i></sub><br />
+      <b>🤖 Machine Learning Researcher @ The Data Mine · Purdue University</b> <sub><i>(Part-time)</i></sub><br />
       <sub><code>Aug 2024 – May 2025 · 10 mos</code> &nbsp;|&nbsp; Indianapolis, IN · Hybrid</sub>
       <ul>
         <li>Developed an automated parsing RAG architecture for critical patent data extraction using <b>Python, LLaMA, and NLP frameworks</b>, compressing manual review workflows from <b>2–3 hours to under 30 seconds</b>.</li>
@@ -87,7 +87,7 @@
   </tr>
   <tr>
     <td width="100%" valign="top">
-      <b>💻 Software Engineer Intern — Colorado School of Mines</b> <sub><i>(Internship)</i></sub><br />
+      <b>💻 Software Engineer Intern @ Colorado School of Mines</b> <sub><i>(Internship)</i></sub><br />
       <sub><code>May 2022 – Jul 2022 · 3 mos</code> &nbsp;|&nbsp; Golden, CO · Hybrid</sub>
       <ul>
         <li>Built a volunteer-matching web application supporting <b>1,000+ users</b> alongside a 5-person team, boosting core platform performance and feature delivery speeds by <b>20%</b>.</li>
@@ -109,16 +109,19 @@
       <h4>🏛️ Purdue University</h4>
       <p>
         <b>B.S. in Computer Science</b><br />
-        <sub><code>Aug 2024 – Dec 2027</code> &nbsp;|&nbsp; West Lafayette, IN</sub>
+        <sub><code>Aug 2024 - Dec 2027</code> &nbsp;|&nbsp; West Lafayette, IN</sub>
       </p>
       <sub><b>Focus &amp; Coursework:</b> Programming Languages · x86 Assembly · Principal Component Analysis · PostgreSQL · Data Structures &amp; Algorithms</sub>
     </td>
     <td width="40%" valign="top">
       <h4>🌐 Languages</h4>
       <ul>
-        <li><b>English</b> — Primary</li>
-        <li><b>Bengali</b> — <sub>Native or bilingual proficiency</sub></li>
-        <li><b>Assamese</b> — <sub>Full professional proficiency</sub></li>
+        <li><b>English</b> - Primary</li>
+        <li><b>Spanish</b> - Full professional proficiency</li>
+        <li><b>Bengali</b> - <sub>Native or bilingual proficiency</sub></li>
+        <li><b>Hindi</b> - <sub>Native or bilingual proficiency</sub></li>
+        <li><b>Bengali</b> - <sub>Native or bilingual proficiency</sub></li>
+        <li><b>Urdu</b> — <sub>Native or bilingual proficiency</sub></li>
       </ul>
     </td>
   </tr>
