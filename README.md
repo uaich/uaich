@@ -191,3 +191,55 @@
     </td>
   </tr>
 </table>
+
+---
+
+## 🚀 Featured Projects
+
+<div align="center">
+  <a href="https://github.com/uaich/docpilot">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=uaich&repo=docpilot&theme=tokyonight&border_color=1e3a5f" alt="DocPilot Repository Card" />
+  </a>
+  <a href="https://github.com/uaich/ai-eng-portfolio">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=uaich&repo=ai-eng-portfolio&theme=tokyonight&border_color=1e3a5f" alt="ai-eng-portfolio Repository Card" />
+  </a>
+</div>
+
+<br />
+
+<table>
+  <thead>
+    <tr>
+      <th align="left">Project</th>
+      <th align="left">Highlights</th>
+      <th align="left">Stack</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://github.com/uaich/docpilot"><b>DocPilot</b></a></td>
+      <td>Production-oriented enterprise RAG Q&amp;A service featuring multi-format ingestion (PDF/OCR/DOCX/CSV), hybrid BM25 + FAISS retrieval, version-conflict resolution, prompt-injection defense, and a 69-case evaluation harness.</td>
+      <td><code>Python</code> <code>FastAPI</code> <code>FAISS</code> <code>BM25</code> <code>RAG</code></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/uaich/ai-eng-portfolio"><b>AI Engineering Portfolio</b></a></td>
+      <td>Foundational LLM systems work covering unified OpenAI/Ollama completion &amp; streaming interfaces, sampling controls, token workflows, and automated pytest verification.</td>
+      <td><code>Python</code> <code>OpenAI API</code> <code>Ollama</code> <code>pytest</code></td>
+    </tr>
+    <tr>
+      <td><b>MOIM</b> <sub><i>(Nov 2025 – Present)</i></sub></td>
+      <td>Full-stack university community, events, and interactive 3D carpool startup platform with authenticated Supabase persistence and role-secured schemas.</td>
+      <td><code>Next.js</code> <code>TypeScript</code> <code>Supabase</code> <code>Express</code></td>
+    </tr>
+    <tr>
+      <td><b>Tuition Prediction App</b> <sub><i>(May 2025)</i></sub></td>
+      <td>Statistical modeling app predicting college tuition from housing and cost-of-living indicators, achieving <b>70%+ accuracy</b> and high determination metrics.</td>
+      <td><code>Python</code> <code>Pandas</code> <code>Statistics</code></td>
+    </tr>
+    <tr>
+      <td><b>Stock Market Prediction App</b> <sub><i>(Aug 2023 – May 2024)</i></sub></td>
+      <td>LSTM time-series forecasting model developed with a Colorado School of Mines professor and presented live to an audience of <b>100+ people</b>.</td>
+      <td><code>Python</code> <code>LSTM</code> <code>ML</code></td>
+    </tr>
+  </tbody>
+</table>
