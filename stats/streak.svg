@@ -1,0 +1,28 @@
+<svg width="495" height="195" viewBox="0 0 495 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Contribution Streak (Public + Private)">
+  <style>
+    .num { font: 700 28px 'Segoe UI', Ubuntu, Sans-Serif; fill: #f1f5f9; }
+    .num-accent { font: 700 28px 'Segoe UI', Ubuntu, Sans-Serif; fill: #38bdf8; }
+    .title { font: 600 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: #70a5fd; }
+    .title-accent { font: 700 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: #d4b475; }
+    .date { font: 500 11px 'Segoe UI', Ubuntu, Sans-Serif; fill: #94a3b8; }
+  </style>
+  <rect x="0.5" y="0.5" rx="6" width="494" height="194" fill="#1a1b27" stroke="#1e3a5f" stroke-width="1"/>
+  <line x1="165" y1="28" x2="165" y2="167" stroke="#1e3a5f" stroke-width="1"/>
+  <line x1="330" y1="28" x2="330" y2="167" stroke="#1e3a5f" stroke-width="1"/>
+
+  <!-- Left: Total Contributions -->
+  <text x="82.5" y="76" text-anchor="middle" class="num">251</text>
+  <text x="82.5" y="108" text-anchor="middle" class="title">Total Contributions</text>
+  <text x="82.5" y="132" text-anchor="middle" class="date">Sep 26 – Dec 12, 2026</text>
+
+  <!-- Center: Current Streak -->
+  <circle cx="247.5" cy="68" r="34" stroke="#d4b475" stroke-width="4" fill="none"/>
+  <text x="247.5" y="77" text-anchor="middle" class="num-accent">2</text>
+  <text x="247.5" y="124" text-anchor="middle" class="title-accent">Current Streak</text>
+  <text x="247.5" y="146" text-anchor="middle" class="date">Dec 11 – Dec 12</text>
+
+  <!-- Right: Longest Streak -->
+  <text x="412.5" y="76" text-anchor="middle" class="num">8</text>
+  <text x="412.5" y="108" text-anchor="middle" class="title">Longest Streak</text>
+  <text x="412.5" y="132" text-anchor="middle" class="date">Oct 17 – Oct 24</text>
+</svg>

@@ -252,10 +252,10 @@
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=uaich&show_icons=true&theme=tokyonight&border_color=1e3a5f&include_all_commits=true&count_private=true" alt="Urjit Aich's GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=uaich&layout=compact&theme=tokyonight&border_color=1e3a5f" alt="Top Languages" />
+  <img height="185" src="stats/github-stats.svg" alt="Urjit Aich's GitHub Stats (Public + Private)" />
+  <img height="185" src="stats/top-langs.svg" alt="Most Used Languages (Public + Private)" />
   <br />
-  <img height="175" src="https://streak-stats.demolab.com?user=uaich&theme=tokyonight&border=1e3a5f" alt="GitHub Streak" />
+  <img height="180" src="stats/streak.svg" alt="Contribution Streak (Public + Private)" />
 </div>
 
 ---

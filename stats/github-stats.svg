@@ -1,0 +1,52 @@
+<svg width="467" height="205" viewBox="0 0 467 205" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Urjit Aich's GitHub Stats (Public + Private)">
+  <style>
+    .header { font: 700 17px 'Segoe UI', Ubuntu, Sans-Serif; fill: #70a5fd; }
+    .sub { font: 500 10.5px 'Segoe UI', Ubuntu, Sans-Serif; fill: #64748b; }
+    .stat-label { font: 600 12.5px 'Segoe UI', Ubuntu, Sans-Serif; fill: #a9b1d6; }
+    .stat-value { font: 700 12.5px 'Segoe UI', Ubuntu, Sans-Serif; fill: #f1f5f9; }
+    .rank-text { font: 800 22px 'Segoe UI', Ubuntu, Sans-Serif; fill: #f1f5f9; }
+    .rank-sub { font: 600 10px 'Segoe UI', Ubuntu, Sans-Serif; fill: #70a5fd; }
+  </style>
+  <rect x="0.5" y="0.5" rx="6" width="466" height="204" fill="#1a1b27" stroke="#1e3a5f" stroke-width="1"/>
+  <text x="25" y="34" class="header">Urjit Aich's GitHub Stats</text>
+  <text x="25" y="48" class="sub">Includes public + private repositories</text>
+  
+    <g transform="translate(25, 66)">
+      <circle cx="5" cy="-4" r="3.5" fill="#38bdf8" />
+      <text x="17" y="0" class="stat-label">Total Contributions (1y):</text>
+      <text x="276" y="0" text-anchor="end" class="stat-value">251</text>
+    </g>
+    <g transform="translate(25, 88)">
+      <circle cx="5" cy="-4" r="3.5" fill="#70a5fd" />
+      <text x="17" y="0" class="stat-label">Total Commits (All Repos):</text>
+      <text x="276" y="0" text-anchor="end" class="stat-value">241</text>
+    </g>
+    <g transform="translate(25, 110)">
+      <circle cx="5" cy="-4" r="3.5" fill="#d4b475" />
+      <text x="17" y="0" class="stat-label">Private Repo Commits:</text>
+      <text x="276" y="0" text-anchor="end" class="stat-value">210</text>
+    </g>
+    <g transform="translate(25, 132)">
+      <circle cx="5" cy="-4" r="3.5" fill="#38bdf8" />
+      <text x="17" y="0" class="stat-label">Pull Requests Authored:</text>
+      <text x="276" y="0" text-anchor="end" class="stat-value">5</text>
+    </g>
+    <g transform="translate(25, 154)">
+      <circle cx="5" cy="-4" r="3.5" fill="#70a5fd" />
+      <text x="17" y="0" class="stat-label">Repositories (Owned / Active):</text>
+      <text x="276" y="0" text-anchor="end" class="stat-value">5 / 6</text>
+    </g>
+    <g transform="translate(25, 176)">
+      <circle cx="5" cy="-4" r="3.5" fill="#d4b475" />
+      <text x="17" y="0" class="stat-label">Active Coding Days:</text>
+      <text x="276" y="0" text-anchor="end" class="stat-value">49 days</text>
+    </g>
+  <g transform="translate(388, 112)">
+    <circle cx="0" cy="0" r="40" stroke="#1e293b" stroke-width="6" fill="none"/>
+    <circle cx="0" cy="0" r="40" stroke="#38bdf8" stroke-width="6" stroke-linecap="round"
+      stroke-dasharray="251.3" stroke-dashoffset="37.7"
+      transform="rotate(-90)" fill="none"/>
+    <text x="0" y="6" text-anchor="middle" class="rank-text">A+</text>
+    <text x="0" y="56" text-anchor="middle" class="rank-sub">ALL-REPO TIER</text>
+  </g>
+</svg>
