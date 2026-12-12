@@ -12,6 +12,9 @@
 
 <!-- Social & Quick Action Pills -->
 <p>
+  <a href="https://uaich.github.io" target="_blank">
+    <img src="https://img.shields.io/badge/Website-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal Website" />
+  </a>
   <a href="https://www.linkedin.com/in/urjitaich" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -40,6 +43,7 @@
         <li>🔬 <b>Research &amp; AI:</b> Built automated RAG patent-extraction pipelines at <i>The Data Mine – Purdue University</i> and parallelized localized LLM workflows as a Research Assistant at <i>Purdue University</i>.</li>
         <li>🛠️ <b>Full-Stack Engineering:</b> Building end-to-end systems with Next.js, TypeScript, FastAPI, Python, PostgreSQL, and Supabase: from university community platforms to enterprise document Q&amp;A harnesses.</li>
         <li>📍 <b>From → Studying:</b> Denver, Colorado → West Lafayette, Indiana.</li>
+        <li>🌐 <b>Personal Website:</b> <a href="https://uaich.github.io">uaich.github.io</a> — interactive portfolio with Three.js 3D renders.</li>
         <li>📫 <b>Reach me at:</b> <a href="mailto:urjit.aich@gmail.com">urjit.aich@gmail.com</a> or on <a href="https://www.linkedin.com/in/urjitaich">LinkedIn</a>.</li>
       </ul>
       <p>
@@ -220,6 +224,11 @@
   </thead>
   <tbody>
     <tr>
+      <td><a href="https://github.com/uaich/uaich.github.io"><b>3D Engineering Portfolio</b></a> (<a href="https://uaich.github.io">Live</a>)</td>
+      <td>Modernized personal portfolio &amp; interactive 3D engineering lab featuring procedural Denver terrain + cyber-koi, RAG vector lattice, MOIM 3D cabin, and PCA eigen-manifold scenes.</td>
+      <td><code>React</code> <code>TypeScript</code> <code>Three.js</code> <code>Tailwind</code></td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/uaich/docpilot"><b>DocPilot</b></a></td>
       <td>Production-oriented enterprise RAG Q&amp;A service featuring multi-format ingestion (PDF/OCR/DOCX/CSV), hybrid BM25 + FAISS retrieval, version-conflict resolution, prompt-injection defense, and a 69-case evaluation harness.</td>
       <td><code>Python</code> <code>FastAPI</code> <code>FAISS</code> <code>BM25</code> <code>RAG</code></td>
@@ -267,6 +276,9 @@
 Exploring **AI systems**, **scalable full-stack applications**, and **machine learning research** — always happy to chat about engineering, research, or building something new.
 
 <p>
+  <a href="https://uaich.github.io" target="_blank">
+    <img src="https://img.shields.io/badge/Live%20Portfolio-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/urjitaich" target="_blank">
     <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
   </a>
