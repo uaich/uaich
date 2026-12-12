@@ -55,3 +55,71 @@
     </td>
   </tr>
 </table>
+
+---
+
+## 💼 Experience
+
+<table>
+  <tr>
+    <td width="100%" valign="top">
+      <b>🔬 Research Assistant — Purdue University</b><br />
+      <sub><code>Jun 2025 – Nov 2025 · 6 mos</code> &nbsp;|&nbsp; West Lafayette, IN · On-site</sub>
+      <ul>
+        <li>Conducted a systematic literature review of <b>100+ research papers</b>, helping train and refine LLM outputs.</li>
+        <li>Optimized runtime performance and parallelized a <b>localized Large Language Model (LLM)</b>, increasing data parsing accuracy.</li>
+        <li>Analyzed correlational relationships between AI adoption and job markets, identifying skewness toward entry-level computing roles.</li>
+      </ul>
+      <sub><b>Skills:</b> Full-Stack Development · Object-Oriented Programming (OOP)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="100%" valign="top">
+      <b>🤖 Machine Learning Researcher — The Data Mine · Purdue University</b> <sub><i>(Part-time)</i></sub><br />
+      <sub><code>Aug 2024 – May 2025 · 10 mos</code> &nbsp;|&nbsp; Indianapolis, IN · Hybrid</sub>
+      <ul>
+        <li>Developed an automated parsing RAG architecture for critical patent data extraction using <b>Python, LLaMA, and NLP frameworks</b>, compressing manual review workflows from <b>2–3 hours to under 30 seconds</b>.</li>
+        <li>Built and deployed an automated <b>table finder</b>, reducing document reading time by <b>50%+</b>.</li>
+        <li>Presented technical capabilities to internal stakeholders, resulting in adoption by a cross-functional team of <b>50+ research scientists</b>.</li>
+      </ul>
+      <sub><b>Skills:</b> Full-Stack Development · Software Development · Machine Learning &amp; NLP</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="100%" valign="top">
+      <b>💻 Software Engineer Intern — Colorado School of Mines</b> <sub><i>(Internship)</i></sub><br />
+      <sub><code>May 2022 – Jul 2022 · 3 mos</code> &nbsp;|&nbsp; Golden, CO · Hybrid</sub>
+      <ul>
+        <li>Built a volunteer-matching web application supporting <b>1,000+ users</b> alongside a 5-person team, boosting core platform performance and feature delivery speeds by <b>20%</b>.</li>
+        <li>Collaborated within an agile 5-person team to synthesize frontend and backend data structures, reducing release lifecycle bottlenecks.</li>
+        <li>Designed the application UI for seamless frontend-to-backend integration.</li>
+      </ul>
+      <sub><b>Skills:</b> Full-Stack Development · Software Development</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🎓 Education &amp; Languages
+
+<table>
+  <tr>
+    <td width="60%" valign="top">
+      <h4>🏛️ Purdue University</h4>
+      <p>
+        <b>B.S. in Computer Science</b><br />
+        <sub><code>Aug 2024 – Dec 2027</code> &nbsp;|&nbsp; West Lafayette, IN</sub>
+      </p>
+      <sub><b>Focus &amp; Coursework:</b> Programming Languages · x86 Assembly · Principal Component Analysis · PostgreSQL · Data Structures &amp; Algorithms</sub>
+    </td>
+    <td width="40%" valign="top">
+      <h4>🌐 Languages</h4>
+      <ul>
+        <li><b>English</b> — Primary</li>
+        <li><b>Bengali</b> — <sub>Native or bilingual proficiency</sub></li>
+        <li><b>Assamese</b> — <sub>Full professional proficiency</sub></li>
+      </ul>
+    </td>
+  </tr>
+</table>
