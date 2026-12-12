@@ -243,3 +243,40 @@
     </tr>
   </tbody>
 </table>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=uaich&show_icons=true&theme=tokyonight&border_color=1e3a5f&include_all_commits=true&count_private=true" alt="Urjit Aich's GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=uaich&layout=compact&theme=tokyonight&border_color=1e3a5f" alt="Top Languages" />
+  <br />
+  <img height="175" src="https://streak-stats.demolab.com?user=uaich&theme=tokyonight&border=1e3a5f" alt="GitHub Streak" />
+</div>
+
+---
+
+## 🤝 Connect &amp; Interests
+
+<div align="center">
+
+Exploring **AI systems**, **scalable full-stack applications**, and **machine learning research** — always happy to chat about engineering, research, or building something new.
+
+<p>
+  <a href="https://www.linkedin.com/in/urjitaich" target="_blank">
+    <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+  </a>
+  <a href="https://github.com/uaich" target="_blank">
+    <img src="https://img.shields.io/badge/Follow%20on%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
+  </a>
+  <a href="mailto:urjit.aich@gmail.com">
+    <img src="https://img.shields.io/badge/Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Me" />
+  </a>
+</p>
+
+<sub>Denver, CO 🏔️ &nbsp;•&nbsp; Purdue University 🚂 &nbsp;•&nbsp; Daily koi powered by <a href="https://github.com/yalongwastaken/git-koi">git-koi</a></sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:1e3a5f,100:0f172a&height=110&section=footer" alt="Footer Banner" />
+
+</div>
