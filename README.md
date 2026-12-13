@@ -1,5 +1,7 @@
 <div align="center">
 
+<img width="100%" src="assets/header-banner.svg" alt="Urjit Aich - Computer Science at Purdue University" />
+
 <!-- Animated Typing Tagline -->
 <a href="https://www.linkedin.com/in/urjitaich">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=CS+%40+Purdue+University+(Class+of+2027);ML+Researcher+%7C+LLM+%26+RAG+Systems+Builder;Full-Stack+Engineer+%7C+Originally+from+Denver%2C+CO" alt="Typing SVG" />

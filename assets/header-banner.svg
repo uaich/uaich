@@ -1,0 +1,26 @@
+<svg width="1200" height="220" viewBox="0 0 1200 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Urjit Aich</title>
+  <desc id="desc">Computer Science at Purdue University, machine learning research, and full-stack engineering</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F172A"/>
+      <stop offset="0.55" stop-color="#172554"/>
+      <stop offset="1" stop-color="#075985"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="130" y1="188" x2="1070" y2="188" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="0.55" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#C4B5FD"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="218" rx="18" fill="url(#background)" stroke="#1E3A5F" stroke-width="2"/>
+  <circle cx="1080" cy="38" r="150" fill="#38BDF8" fill-opacity="0.055"/>
+  <circle cx="1080" cy="38" r="96" stroke="#38BDF8" stroke-opacity="0.12" stroke-width="2"/>
+  <circle cx="1080" cy="38" r="44" stroke="#38BDF8" stroke-opacity="0.18" stroke-width="2"/>
+  <path d="M1001 45C1031 13 1064 13 1094 45C1124 77 1157 77 1187 45" stroke="#7DD3FC" stroke-opacity="0.22" stroke-width="3"/>
+
+  <text x="70" y="104" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="2">URJIT AICH</text>
+  <rect x="70" y="126" width="170" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="70" y="168" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="600" letter-spacing="1">CS @ Purdue  /  ML Research  /  Full-Stack Engineering</text>
+</svg>
