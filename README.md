@@ -1,8 +1,5 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a5f,100:0284c7&height=210&section=header&text=Urjit%20Aich&fontSize=54&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=CS%20%40%20Purdue%20University%20%7C%20ML%20%26%20Full-Stack%20Engineering%20%7C%20Denver%2C%20CO&descSize=16&descAlignY=60&descColor=bae6fd" alt="Urjit Aich Header Banner" />
-
 <!-- Animated Typing Tagline -->
 <a href="https://www.linkedin.com/in/urjitaich">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=CS+%40+Purdue+University+(Class+of+2027);ML+Researcher+%7C+LLM+%26+RAG+Systems+Builder;Full-Stack+Engineer+%7C+Originally+from+Denver%2C+CO" alt="Typing SVG" />
