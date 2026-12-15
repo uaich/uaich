@@ -124,7 +124,7 @@
         <li><b>Bengali</b> - Native or bilingual proficiency</li>
         <li><b>Hindi</b> - Native or bilingual proficiency</li>
         <li><b>Assamese</b> - Full professional proficiency</li>
-        <li><b>Urdu</b> - Native or bilingual proficiency</li>
+        <li><b>Urdu</b> - Full professional proficiency</li>
       </ul>
     </td>
   </tr>
