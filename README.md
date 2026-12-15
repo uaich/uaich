@@ -121,10 +121,10 @@
       <ul>
         <li><b>English</b> - Primary</li>
         <li><b>Spanish</b> - Full professional proficiency</li>
-        <li><b>Bengali</b> - <sub>Native or bilingual proficiency</sub></li>
-        <li><b>Hindi</b> - <sub>Native or bilingual proficiency</sub></li>
-        <li><b>Bengali</b> - <sub>Native or bilingual proficiency</sub></li>
-        <li><b>Urdu</b> — <sub>Native or bilingual proficiency</sub></li>
+        <li><b>Bengali</b> - Native or bilingual proficiency</li>
+        <li><b>Hindi</b> - Native or bilingual proficiency</li>
+        <li><b>Assamese</b> - Full professional proficiency</li>
+        <li><b>Urdu</b> - Native or bilingual proficiency</li>
       </ul>
     </td>
   </tr>
