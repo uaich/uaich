@@ -4,6 +4,11 @@ import path from "node:path";
 
 const REPO_ROOT = path.resolve(import.meta.dirname, "../..");
 const STATS_DIR = path.join(REPO_ROOT, "stats");
+const README_PATH = path.join(REPO_ROOT, "README.md");
+const RECENT_COMMITS_START = "<!-- RECENT_COMMITS:START -->";
+const RECENT_COMMITS_END = "<!-- RECENT_COMMITS:END -->";
+const MAX_RECENT_COMMITS = 10;
+const MAX_COMMITS_PER_REPO = 4;
 
 const LANG_COLORS = {
   TypeScript: "#3178c6",
@@ -12,10 +17,20 @@ const LANG_COLORS = {
   HTML: "#e34c26",
   Jinja: "#a52a22",
   CSS: "#663399",
+  SCSS: "#c6538c",
   Makefile: "#427819",
   Dockerfile: "#384d54",
   Shell: "#89e051",
   JavaScript: "#f1e05a",
+  "Jupyter Notebook": "#DA5B0B",
+  Java: "#b07219",
+  "C++": "#f34b7d",
+  C: "#555555",
+  R: "#198CE7",
+  TeX: "#3D6117",
+  Go: "#00ADD8",
+  Rust: "#dea584",
+  PowerShell: "#012456",
 };
 
 function resolveToken() {
@@ -71,6 +86,117 @@ function escapeXml(str) {
     .replaceAll(">", "&gt;")
     .replaceAll('"', "&quot;")
     .replaceAll("'", "&apos;");
+}
+
+function escapeHtml(str) {
+  return String(str)
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;");
+}
+
+function truncateText(str, maxLen) {
+  if (str.length <= maxLen) return str;
+  return `${str.slice(0, maxLen - 1).trimEnd()}…`;
+}
+
+function isAutomatedBotCommit(message) {
+  const firstLine = String(message || "").split(/\r?\n/)[0].trim();
+  return /^(koi:|stats:|readme:\s*refresh)/i.test(firstLine);
+}
+
+function selectRecentPublicCommits(commits) {
+  const sorted = [...commits]
+    .filter((c) => !c.isPrivate && !isAutomatedBotCommit(c.message))
+    .sort((a, b) => b.timestamp - a.timestamp);
+
+  const selected = [];
+  const perRepoCount = new Map();
+  const deferred = [];
+
+  for (const commit of sorted) {
+    const count = perRepoCount.get(commit.repoFullName) || 0;
+    if (count < MAX_COMMITS_PER_REPO) {
+      selected.push(commit);
+      perRepoCount.set(commit.repoFullName, count + 1);
+      if (selected.length >= MAX_RECENT_COMMITS) break;
+    } else {
+      deferred.push(commit);
+    }
+  }
+
+  // If fewer than MAX_RECENT_COMMITS across repos, backfill chronologically from deferred commits
+  if (selected.length < MAX_RECENT_COMMITS) {
+    for (const commit of deferred) {
+      selected.push(commit);
+      if (selected.length >= MAX_RECENT_COMMITS) break;
+    }
+    selected.sort((a, b) => b.timestamp - a.timestamp);
+  }
+
+  return selected;
+}
+
+function renderRecentCommitsHtml(commits, summary) {
+  if (!commits.length) {
+    return [
+      "<p><sub>No recent public commits found yet.</sub></p>",
+    ].join("\n");
+  }
+
+  const rows = commits
+    .map((c) => {
+      const subject = truncateText(c.message.split(/\r?\n/)[0].trim() || "(no message)", 76);
+      return [
+        "    <tr>",
+        `      <td><a href="${escapeHtml(c.repoUrl)}"><b>${escapeHtml(c.repoName)}</b></a></td>`,
+        `      <td><a href="${escapeHtml(c.commitUrl)}"><code>${escapeHtml(c.shortSha)}</code></a> ${escapeHtml(subject)}</td>`,
+        `      <td align="right" nowrap="nowrap"><sub>${escapeHtml(formatDateLabel(c.day))}</sub></td>`,
+        "    </tr>",
+      ].join("\n");
+    })
+    .join("\n");
+
+  return [
+    "<table>",
+    "  <thead>",
+    "    <tr>",
+    '      <th align="left">Repository</th>',
+    '      <th align="left">Commit</th>',
+    '      <th align="right">Date</th>',
+    "    </tr>",
+    "  </thead>",
+    "  <tbody>",
+    rows,
+    "  </tbody>",
+    "</table>",
+    "",
+    `<p align="center"><sub>Auto-updated every 24h via GitHub Actions &nbsp;•&nbsp; Tracking <b>${summary.uniqueCommits.toLocaleString("en-US")}</b> commits across <b>${summary.contributedRepos}</b> repositories (<b>${summary.privateCommits.toLocaleString("en-US")}</b> private)</sub></p>`,
+  ].join("\n");
+}
+
+function updateReadmeRecentCommits(commits, summary) {
+  if (!fs.existsSync(README_PATH)) return false;
+  const readme = fs.readFileSync(README_PATH, "utf8");
+  const startIdx = readme.indexOf(RECENT_COMMITS_START);
+  const endIdx = readme.indexOf(RECENT_COMMITS_END);
+  if (startIdx === -1 || endIdx === -1 || endIdx < startIdx) {
+    console.log("README markers not found; skipping README Recent Commits update.");
+    return false;
+  }
+
+  const lineEnding = readme.includes("\r\n") ? "\r\n" : "\n";
+  const rendered = renderRecentCommitsHtml(commits, summary).replaceAll("\n", lineEnding);
+  const replacement = `${RECENT_COMMITS_START}${lineEnding}${rendered}${lineEnding}${RECENT_COMMITS_END}`;
+  const updated =
+    readme.slice(0, startIdx) + replacement + readme.slice(endIdx + RECENT_COMMITS_END.length);
+
+  if (updated !== readme) {
+    fs.writeFileSync(README_PATH, updated, "utf8");
+    return true;
+  }
+  return false;
 }
 
 function formatDateLabel(isoDay) {
@@ -283,15 +409,21 @@ async function main() {
     .filter(Boolean);
   const authors = [login, ...extraEmails];
 
-  const repos = (
-    await ghJson(
-      "https://api.github.com/user/repos?per_page=100&affiliation=owner,collaborator,organization_member",
+  const repos = [];
+  let repoPage = 1;
+  while (true) {
+    const pageRepos = await ghJson(
+      `https://api.github.com/user/repos?per_page=100&page=${repoPage}&affiliation=owner,collaborator,organization_member`,
       token
-    )
-  ).filter((r) => !r.fork);
+    );
+    repos.push(...pageRepos.filter((r) => !r.fork));
+    if (pageRepos.length < 100) break;
+    repoPage++;
+  }
 
   const seenShas = new Set();
   const privateShas = new Set();
+  const commitRecords = [];
   const dayCounts = new Map();
   const langs = new Map();
   let ownedRepos = 0;
@@ -310,24 +442,45 @@ async function main() {
     }
 
     const branches = await ghJson(`https://api.github.com/repos/${repo.full_name}/branches?per_page=100`, token);
+    if (!Array.isArray(branches) || branches.length === 0) continue;
+
     let repoHasCommit = false;
     for (const branch of branches) {
       for (const author of authors) {
         let page = 1;
         while (true) {
-          const batch = await ghJson(
-            `https://api.github.com/repos/${repo.full_name}/commits?sha=${encodeURIComponent(
-              branch.commit.sha
-            )}&author=${encodeURIComponent(author)}&per_page=100&page=${page}`,
-            token
-          );
+          let batch;
+          try {
+            batch = await ghJson(
+              `https://api.github.com/repos/${repo.full_name}/commits?sha=${encodeURIComponent(
+                branch.commit.sha
+              )}&author=${encodeURIComponent(author)}&per_page=100&page=${page}`,
+              token
+            );
+          } catch (err) {
+            if (String(err.message).includes(" 409 ")) break;
+            throw err;
+          }
           for (const commit of batch) {
             repoHasCommit = true;
             if (repo.private) privateShas.add(commit.sha);
             if (!seenShas.has(commit.sha)) {
               seenShas.add(commit.sha);
-              const day = new Date(commit.commit.author.date).toISOString().slice(0, 10);
+              const dateIso = commit.commit.author.date;
+              const day = new Date(dateIso).toISOString().slice(0, 10);
               dayCounts.set(day, (dayCounts.get(day) || 0) + 1);
+              commitRecords.push({
+                sha: commit.sha,
+                shortSha: commit.sha.slice(0, 7),
+                repoName: repo.name,
+                repoFullName: repo.full_name,
+                repoUrl: repo.html_url,
+                commitUrl: commit.html_url,
+                message: commit.commit.message || "",
+                day,
+                timestamp: Date.parse(dateIso) || 0,
+                isPrivate: Boolean(repo.private),
+              });
             }
           }
           if (batch.length < 100) break;
@@ -413,13 +566,27 @@ async function main() {
   };
 
   const langEntries = [...langs.entries()].sort((a, b) => b[1] - a[1]);
+  const recentPublicCommits = selectRecentPublicCommits(commitRecords);
 
   fs.mkdirSync(STATS_DIR, { recursive: true });
   fs.writeFileSync(path.join(STATS_DIR, "github-stats.svg"), renderGithubStatsSvg(summary), "utf8");
   fs.writeFileSync(path.join(STATS_DIR, "top-langs.svg"), renderTopLangsSvg(langEntries), "utf8");
   fs.writeFileSync(path.join(STATS_DIR, "streak.svg"), renderStreakSvg(summary), "utf8");
+  const readmeUpdated = updateReadmeRecentCommits(recentPublicCommits, summary);
 
-  console.log("Generated stats SVGs:", JSON.stringify({ ...summary, topLanguages: langEntries.slice(0, 6) }, null, 2));
+  console.log(
+    "Generated stats SVGs & recent commits:",
+    JSON.stringify(
+      {
+        ...summary,
+        topLanguages: langEntries.slice(0, 6),
+        recentPublicCommitsCount: recentPublicCommits.length,
+        readmeUpdated,
+      },
+      null,
+      2
+    )
+  );
 }
 
 main().catch((err) => {

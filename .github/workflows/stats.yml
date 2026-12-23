@@ -1,40 +1,46 @@
-name: Update GitHub Stats
+name: Update GitHub Stats & Recent Commits
 
 on:
   schedule:
+    # Runs once every 24 hours at 00:25 UTC
     - cron: "25 0 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
-concurrency: stats
+concurrency:
+  group: profile-stats-and-commits
+  cancel-in-progress: false
 
 jobs:
-  update-stats:
+  update-stats-and-readme:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - name: Generate all-repo SVG stats
+      - name: Generate all-repo SVG stats and refresh README commits
         env:
           STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
         run: |
           if [ -z "$STATS_TOKEN" ]; then
-            echo "STATS_TOKEN secret not configured; preserving existing private-inclusive stats SVGs."
+            echo "::warning::STATS_TOKEN secret is not configured. Add a GitHub Personal Access Token (repo + read:user read access) as repository secret STATS_TOKEN so this job can include private and public commits every 24 hours. Preserving existing stats SVGs and README section."
             exit 0
           fi
           node .github/scripts/update-stats.mjs
-      - name: Commit updated stats SVGs
+      - name: Commit and push updated stats and README
         run: |
-          git add stats/
+          git add stats/ README.md
           if git diff --cached --quiet; then
-            echo "Stats unchanged."
+            echo "Stats and recent commits unchanged."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "stats: refresh all-repo GitHub stats"
-          git push
+          git commit -m "stats: refresh GitHub stats and recent commits"
+          git pull --rebase origin main
+          git push origin main

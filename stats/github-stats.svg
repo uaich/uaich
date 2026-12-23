@@ -14,32 +14,32 @@
     <g transform="translate(25, 66)">
       <circle cx="5" cy="-4" r="3.5" fill="#38bdf8" />
       <text x="17" y="0" class="stat-label">Total Contributions (1y):</text>
-      <text x="276" y="0" text-anchor="end" class="stat-value">251</text>
+      <text x="276" y="0" text-anchor="end" class="stat-value">362</text>
     </g>
     <g transform="translate(25, 88)">
       <circle cx="5" cy="-4" r="3.5" fill="#70a5fd" />
       <text x="17" y="0" class="stat-label">Total Commits (All Repos):</text>
-      <text x="276" y="0" text-anchor="end" class="stat-value">241</text>
+      <text x="276" y="0" text-anchor="end" class="stat-value">348</text>
     </g>
     <g transform="translate(25, 110)">
       <circle cx="5" cy="-4" r="3.5" fill="#d4b475" />
       <text x="17" y="0" class="stat-label">Private Repo Commits:</text>
-      <text x="276" y="0" text-anchor="end" class="stat-value">210</text>
+      <text x="276" y="0" text-anchor="end" class="stat-value">211</text>
     </g>
     <g transform="translate(25, 132)">
       <circle cx="5" cy="-4" r="3.5" fill="#38bdf8" />
       <text x="17" y="0" class="stat-label">Pull Requests Authored:</text>
-      <text x="276" y="0" text-anchor="end" class="stat-value">5</text>
+      <text x="276" y="0" text-anchor="end" class="stat-value">6</text>
     </g>
     <g transform="translate(25, 154)">
       <circle cx="5" cy="-4" r="3.5" fill="#70a5fd" />
       <text x="17" y="0" class="stat-label">Repositories (Owned / Active):</text>
-      <text x="276" y="0" text-anchor="end" class="stat-value">5 / 6</text>
+      <text x="276" y="0" text-anchor="end" class="stat-value">8 / 9</text>
     </g>
     <g transform="translate(25, 176)">
       <circle cx="5" cy="-4" r="3.5" fill="#d4b475" />
       <text x="17" y="0" class="stat-label">Active Coding Days:</text>
-      <text x="276" y="0" text-anchor="end" class="stat-value">49 days</text>
+      <text x="276" y="0" text-anchor="end" class="stat-value">55 days</text>
     </g>
   <g transform="translate(388, 112)">
     <circle cx="0" cy="0" r="40" stroke="#1e293b" stroke-width="6" fill="none"/>

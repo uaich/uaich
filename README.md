@@ -268,6 +268,76 @@
 
 ---
 
+## ⚡ Latest Commits
+
+<!-- RECENT_COMMITS:START -->
+<table>
+  <thead>
+    <tr>
+      <th align="left">Repository</th>
+      <th align="left">Commit</th>
+      <th align="right">Date</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://github.com/uaich/AutoMATA"><b>AutoMATA</b></a></td>
+      <td><a href="https://github.com/uaich/AutoMATA/commit/1f20363b382a3875f464d6809a5d9e18110788b1"><code>1f20363</code></a> docs: add SUMMARY.md with architecture, verification, smoke tests, and comm…</td>
+      <td align="right" nowrap="nowrap"><sub>Dec 23, 2026</sub></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/uaich/AutoMATA"><b>AutoMATA</b></a></td>
+      <td><a href="https://github.com/uaich/AutoMATA/commit/0e7e49d0cc7dcff7698f5cddbef1849d53a8ff1f"><code>0e7e49d</code></a> chore(web): cap Next.js experimental build worker cpus to 2</td>
+      <td align="right" nowrap="nowrap"><sub>Dec 23, 2026</sub></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/uaich/AutoMATA"><b>AutoMATA</b></a></td>
+      <td><a href="https://github.com/uaich/AutoMATA/commit/70501bd7606d1b8eb492aa764fcd14461b20a55b"><code>70501bd</code></a> fix(web): resolve MathLive MathfieldElement via customElements to avoid SSR…</td>
+      <td align="right" nowrap="nowrap"><sub>Dec 23, 2026</sub></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/uaich/AutoMATA"><b>AutoMATA</b></a></td>
+      <td><a href="https://github.com/uaich/AutoMATA/commit/5f678f7bbf9fa8c93aa5b6011f66f6f814392550"><code>5f678f7</code></a> docs: add root README with monorepo layout, run commands, and API example</td>
+      <td align="right" nowrap="nowrap"><sub>Dec 23, 2026</sub></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/uaich/ai-eng-portfolio"><b>ai-eng-portfolio</b></a></td>
+      <td><a href="https://github.com/uaich/ai-eng-portfolio/commit/a254b15c7a87c54f19c4c7e5fd9eca09d49d6b98"><code>a254b15</code></a> classifier using sdk</td>
+      <td align="right" nowrap="nowrap"><sub>Dec 22, 2026</sub></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/uaich/ai-eng-portfolio"><b>ai-eng-portfolio</b></a></td>
+      <td><a href="https://github.com/uaich/ai-eng-portfolio/commit/3095a228d4e4f282217632be9f53c66dd3c60103"><code>3095a22</code></a> streammm</td>
+      <td align="right" nowrap="nowrap"><sub>Dec 19, 2026</sub></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/uaich/uaich"><b>uaich</b></a></td>
+      <td><a href="https://github.com/uaich/uaich/commit/ecb79d350aec00158ae3fb6f6f0ab5f34fb32059"><code>ecb79d3</code></a> readme: update Urdu proficiency</td>
+      <td align="right" nowrap="nowrap"><sub>Dec 15, 2026</sub></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/uaich/uaich"><b>uaich</b></a></td>
+      <td><a href="https://github.com/uaich/uaich/commit/efe0ec9a17f9f14834f16f4415dcd9fe879895f7"><code>efe0ec9</code></a> readme: unify languages formatting and restore Assamese</td>
+      <td align="right" nowrap="nowrap"><sub>Dec 15, 2026</sub></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/uaich/UACoursework-Purdue"><b>UACoursework-Purdue</b></a></td>
+      <td><a href="https://github.com/uaich/UACoursework-Purdue/commit/cacd632f8a5824e1253458f0424f3b9e183acfae"><code>cacd632</code></a> docs: fix banners with local SVGs and simplify root README</td>
+      <td align="right" nowrap="nowrap"><sub>Dec 14, 2026</sub></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/uaich/UACoursework-Purdue"><b>UACoursework-Purdue</b></a></td>
+      <td><a href="https://github.com/uaich/UACoursework-Purdue/commit/12f498dd739c1090e2d27c252c383b179137cfbb"><code>12f498d</code></a> docs: modernize Purdue, CS 252, and CS 307 READMEs</td>
+      <td align="right" nowrap="nowrap"><sub>Dec 14, 2026</sub></td>
+    </tr>
+  </tbody>
+</table>
+
+<p align="center"><sub>Auto-updated every 24h via GitHub Actions &nbsp;•&nbsp; Tracking <b>348</b> commits across <b>9</b> repositories (<b>211</b> private)</sub></p>
+<!-- RECENT_COMMITS:END -->
+
+---
+
 ## 🤝 Connect &amp; Interests
 
 <div align="center">
