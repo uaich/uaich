@@ -11,9 +11,9 @@
   <line x1="330" y1="28" x2="330" y2="167" stroke="#1e3a5f" stroke-width="1"/>
 
   <!-- Left: Total Contributions -->
-  <text x="82.5" y="76" text-anchor="middle" class="num">362</text>
+  <text x="82.5" y="76" text-anchor="middle" class="num">201</text>
   <text x="82.5" y="108" text-anchor="middle" class="title">Total Contributions</text>
-  <text x="82.5" y="132" text-anchor="middle" class="date">Sep 26 – Dec 23, 2026</text>
+  <text x="82.5" y="132" text-anchor="middle" class="date">Oct 24 – Dec 23, 2026</text>
 
   <!-- Center: Current Streak -->
   <circle cx="247.5" cy="68" r="34" stroke="#d4b475" stroke-width="4" fill="none"/>
@@ -22,7 +22,7 @@
   <text x="247.5" y="146" text-anchor="middle" class="date">Dec 22 – Dec 23</text>
 
   <!-- Right: Longest Streak -->
-  <text x="412.5" y="76" text-anchor="middle" class="num">8</text>
+  <text x="412.5" y="76" text-anchor="middle" class="num">5</text>
   <text x="412.5" y="108" text-anchor="middle" class="title">Longest Streak</text>
-  <text x="412.5" y="132" text-anchor="middle" class="date">Oct 17 – Oct 24</text>
+  <text x="412.5" y="132" text-anchor="middle" class="date">Dec 11 – Dec 15</text>
 </svg>

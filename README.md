@@ -333,7 +333,7 @@
   </tbody>
 </table>
 
-<p align="center"><sub>Auto-updated every 24h via GitHub Actions &nbsp;•&nbsp; Tracking <b>348</b> commits across <b>9</b> repositories (<b>211</b> private)</sub></p>
+<p align="center"><sub>Auto-updated every 24h via GitHub Actions &nbsp;•&nbsp; Tracking <b>170</b> commits across <b>8</b> repositories (<b>32</b> private)</sub></p>
 <!-- RECENT_COMMITS:END -->
 
 ---
