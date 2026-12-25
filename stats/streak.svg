@@ -17,9 +17,9 @@
 
   <!-- Center: Current Streak -->
   <circle cx="247.5" cy="68" r="34" stroke="#d4b475" stroke-width="4" fill="none"/>
-  <text x="247.5" y="77" text-anchor="middle" class="num-accent">2</text>
+  <text x="247.5" y="77" text-anchor="middle" class="num-accent">0</text>
   <text x="247.5" y="124" text-anchor="middle" class="title-accent">Current Streak</text>
-  <text x="247.5" y="146" text-anchor="middle" class="date">Dec 22 – Dec 23</text>
+  <text x="247.5" y="146" text-anchor="middle" class="date">No active streak</text>
 
   <!-- Right: Longest Streak -->
   <text x="412.5" y="76" text-anchor="middle" class="num">5</text>
