@@ -282,23 +282,23 @@
   <tbody>
     <tr>
       <td><a href="https://github.com/uaich/AutoMATA"><b>AutoMATA</b></a></td>
-      <td><a href="https://github.com/uaich/AutoMATA/commit/1f20363b382a3875f464d6809a5d9e18110788b1"><code>1f20363</code></a> docs: add SUMMARY.md with architecture, verification, smoke tests, and comm…</td>
-      <td align="right" nowrap="nowrap"><sub>Dec 23, 2026</sub></td>
+      <td><a href="https://github.com/uaich/AutoMATA/commit/5e41cb4b3811d31b505bd44ce533eef9a8bb0ec9"><code>5e41cb4</code></a> feat(web): add signup, forgot, reset</td>
+      <td align="right" nowrap="nowrap"><sub>Dec 27, 2026</sub></td>
     </tr>
     <tr>
       <td><a href="https://github.com/uaich/AutoMATA"><b>AutoMATA</b></a></td>
-      <td><a href="https://github.com/uaich/AutoMATA/commit/0e7e49d0cc7dcff7698f5cddbef1849d53a8ff1f"><code>0e7e49d</code></a> chore(web): cap Next.js experimental build worker cpus to 2</td>
-      <td align="right" nowrap="nowrap"><sub>Dec 23, 2026</sub></td>
+      <td><a href="https://github.com/uaich/AutoMATA/commit/0a3d64521c3ab8c8a63ccd795d92522fc49a44cb"><code>0a3d645</code></a> feat(web): add ci</td>
+      <td align="right" nowrap="nowrap"><sub>Dec 26, 2026</sub></td>
     </tr>
     <tr>
       <td><a href="https://github.com/uaich/AutoMATA"><b>AutoMATA</b></a></td>
-      <td><a href="https://github.com/uaich/AutoMATA/commit/70501bd7606d1b8eb492aa764fcd14461b20a55b"><code>70501bd</code></a> fix(web): resolve MathLive MathfieldElement via customElements to avoid SSR…</td>
-      <td align="right" nowrap="nowrap"><sub>Dec 23, 2026</sub></td>
+      <td><a href="https://github.com/uaich/AutoMATA/commit/e0a2fc0c38289ebbb3af13c29e15ec2a83b3bbde"><code>e0a2fc0</code></a> feat(web): add sign-in page</td>
+      <td align="right" nowrap="nowrap"><sub>Dec 26, 2026</sub></td>
     </tr>
     <tr>
       <td><a href="https://github.com/uaich/AutoMATA"><b>AutoMATA</b></a></td>
-      <td><a href="https://github.com/uaich/AutoMATA/commit/5f678f7bbf9fa8c93aa5b6011f66f6f814392550"><code>5f678f7</code></a> docs: add root README with monorepo layout, run commands, and API example</td>
-      <td align="right" nowrap="nowrap"><sub>Dec 23, 2026</sub></td>
+      <td><a href="https://github.com/uaich/AutoMATA/commit/b8d11e85bf64cd74d0c91cd19d1044eef67d4ba1"><code>b8d11e8</code></a> chore(web): add signin page design</td>
+      <td align="right" nowrap="nowrap"><sub>Dec 26, 2026</sub></td>
     </tr>
     <tr>
       <td><a href="https://github.com/uaich/ai-eng-portfolio"><b>ai-eng-portfolio</b></a></td>
@@ -333,7 +333,7 @@
   </tbody>
 </table>
 
-<p align="center"><sub>Auto-updated every 24h via GitHub Actions &nbsp;•&nbsp; Tracking <b>170</b> commits across <b>8</b> repositories (<b>32</b> private)</sub></p>
+<p align="center"><sub>Auto-updated every 24h via GitHub Actions &nbsp;•&nbsp; Tracking <b>177</b> commits across <b>8</b> repositories (<b>32</b> private)</sub></p>
 <!-- RECENT_COMMITS:END -->
 
 ---
