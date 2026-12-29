@@ -282,22 +282,22 @@
   <tbody>
     <tr>
       <td><a href="https://github.com/uaich/AutoMATA"><b>AutoMATA</b></a></td>
+      <td><a href="https://github.com/uaich/AutoMATA/commit/c8a96972978919381696c939aa056ea64120b22a"><code>c8a9697</code></a> feat(onboarding): add first-time 4-question signup onboarding flow</td>
+      <td align="right" nowrap="nowrap"><sub>Dec 28, 2026</sub></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/uaich/AutoMATA"><b>AutoMATA</b></a></td>
+      <td><a href="https://github.com/uaich/AutoMATA/commit/4118f11faa89946679fb4f531f5d71022350ad1e"><code>4118f11</code></a> feat(auth): integrate Supabase auth, profiles table, and route protection</td>
+      <td align="right" nowrap="nowrap"><sub>Dec 28, 2026</sub></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/uaich/AutoMATA"><b>AutoMATA</b></a></td>
       <td><a href="https://github.com/uaich/AutoMATA/commit/5e41cb4b3811d31b505bd44ce533eef9a8bb0ec9"><code>5e41cb4</code></a> feat(web): add signup, forgot, reset</td>
       <td align="right" nowrap="nowrap"><sub>Dec 27, 2026</sub></td>
     </tr>
     <tr>
       <td><a href="https://github.com/uaich/AutoMATA"><b>AutoMATA</b></a></td>
       <td><a href="https://github.com/uaich/AutoMATA/commit/0a3d64521c3ab8c8a63ccd795d92522fc49a44cb"><code>0a3d645</code></a> feat(web): add ci</td>
-      <td align="right" nowrap="nowrap"><sub>Dec 26, 2026</sub></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/uaich/AutoMATA"><b>AutoMATA</b></a></td>
-      <td><a href="https://github.com/uaich/AutoMATA/commit/e0a2fc0c38289ebbb3af13c29e15ec2a83b3bbde"><code>e0a2fc0</code></a> feat(web): add sign-in page</td>
-      <td align="right" nowrap="nowrap"><sub>Dec 26, 2026</sub></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/uaich/AutoMATA"><b>AutoMATA</b></a></td>
-      <td><a href="https://github.com/uaich/AutoMATA/commit/b8d11e85bf64cd74d0c91cd19d1044eef67d4ba1"><code>b8d11e8</code></a> chore(web): add signin page design</td>
       <td align="right" nowrap="nowrap"><sub>Dec 26, 2026</sub></td>
     </tr>
     <tr>
@@ -333,7 +333,7 @@
   </tbody>
 </table>
 
-<p align="center"><sub>Auto-updated every 24h via GitHub Actions &nbsp;•&nbsp; Tracking <b>177</b> commits across <b>8</b> repositories (<b>32</b> private)</sub></p>
+<p align="center"><sub>Auto-updated every 24h via GitHub Actions &nbsp;•&nbsp; Tracking <b>179</b> commits across <b>8</b> repositories (<b>32</b> private)</sub></p>
 <!-- RECENT_COMMITS:END -->
 
 ---
