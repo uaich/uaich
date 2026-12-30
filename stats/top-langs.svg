@@ -13,36 +13,36 @@
   <text x="25" y="34" class="header">Most Used Languages</text>
   <text x="25" y="48" class="sub">Across all owned public + private repos</text>
   <g clip-path="url(#bar-clip)">
-    <rect x="25.00" y="62" width="165.80" height="9" fill="#3178c6" />
-    <rect x="190.80" y="62" width="95.88" height="9" fill="#3572A5" />
-    <rect x="286.68" y="62" width="4.17" height="9" fill="#336790" />
-    <rect x="290.85" y="62" width="3.32" height="9" fill="#e34c26" />
-    <rect x="294.18" y="62" width="2.70" height="9" fill="#f34b7d" />
-    <rect x="296.88" y="62" width="8.12" height="9" fill="#64748b" />
+    <rect x="25.00" y="62" width="169.43" height="9" fill="#3178c6" />
+    <rect x="194.43" y="62" width="92.83" height="9" fill="#3572A5" />
+    <rect x="287.26" y="62" width="4.04" height="9" fill="#336790" />
+    <rect x="291.30" y="62" width="3.22" height="9" fill="#e34c26" />
+    <rect x="294.52" y="62" width="2.62" height="9" fill="#f34b7d" />
+    <rect x="297.14" y="62" width="7.86" height="9" fill="#64748b" />
   </g>
   
     <g transform="translate(25, 96)">
       <circle cx="5" cy="-4" r="4.5" fill="#3178c6" />
-      <text x="15" y="0" class="lang-name">TypeScript 59.2%</text>
+      <text x="15" y="0" class="lang-name">TypeScript 60.5%</text>
     </g>
     <g transform="translate(170, 96)">
       <circle cx="5" cy="-4" r="4.5" fill="#3572A5" />
-      <text x="15" y="0" class="lang-name">Python 34.2%</text>
+      <text x="15" y="0" class="lang-name">Python 33.2%</text>
     </g>
     <g transform="translate(25, 124)">
       <circle cx="5" cy="-4" r="4.5" fill="#336790" />
-      <text x="15" y="0" class="lang-name">PLpgSQL 1.5%</text>
+      <text x="15" y="0" class="lang-name">PLpgSQL 1.4%</text>
     </g>
     <g transform="translate(170, 124)">
       <circle cx="5" cy="-4" r="4.5" fill="#e34c26" />
-      <text x="15" y="0" class="lang-name">HTML 1.2%</text>
+      <text x="15" y="0" class="lang-name">HTML 1.1%</text>
     </g>
     <g transform="translate(25, 152)">
       <circle cx="5" cy="-4" r="4.5" fill="#f34b7d" />
-      <text x="15" y="0" class="lang-name">C++ 1.0%</text>
+      <text x="15" y="0" class="lang-name">C++ 0.9%</text>
     </g>
     <g transform="translate(170, 152)">
       <circle cx="5" cy="-4" r="4.5" fill="#64748b" />
-      <text x="15" y="0" class="lang-name">Other 2.9%</text>
+      <text x="15" y="0" class="lang-name">Other 2.8%</text>
     </g>
 </svg>
