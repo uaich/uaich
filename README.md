@@ -282,23 +282,23 @@
   <tbody>
     <tr>
       <td><a href="https://github.com/uaich/AutoMATA"><b>AutoMATA</b></a></td>
+      <td><a href="https://github.com/uaich/AutoMATA/commit/a940cc21cb7216a6b6b53cc6c52af4bfbb0cd44a"><code>a940cc2</code></a> feat(web): Add creator mode</td>
+      <td align="right" nowrap="nowrap"><sub>Dec 30, 2026</sub></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/uaich/AutoMATA"><b>AutoMATA</b></a></td>
+      <td><a href="https://github.com/uaich/AutoMATA/commit/2150dd5bef7ebfaacd207a8e5e2914af40140d0b"><code>2150dd5</code></a> fix(web): refactor UI a bit</td>
+      <td align="right" nowrap="nowrap"><sub>Dec 30, 2026</sub></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/uaich/AutoMATA"><b>AutoMATA</b></a></td>
+      <td><a href="https://github.com/uaich/AutoMATA/commit/e4a313f3afaaf42d706c10e6cf8667c83c6dc560"><code>e4a313f</code></a> feat(web): add ability to create course</td>
+      <td align="right" nowrap="nowrap"><sub>Dec 30, 2026</sub></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/uaich/AutoMATA"><b>AutoMATA</b></a></td>
       <td><a href="https://github.com/uaich/AutoMATA/commit/a248ddc751ac45196981f7f3b7512fdd49fe8aea"><code>a248ddc</code></a> Merge branch 'main' of https://github.com/uaich/AutoMATA</td>
       <td align="right" nowrap="nowrap"><sub>Dec 29, 2026</sub></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/uaich/AutoMATA"><b>AutoMATA</b></a></td>
-      <td><a href="https://github.com/uaich/AutoMATA/commit/0c7e29091b7858ba3d29de89ed23783e0aa092d0"><code>0c7e290</code></a> feat(topic)</td>
-      <td align="right" nowrap="nowrap"><sub>Dec 29, 2026</sub></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/uaich/AutoMATA"><b>AutoMATA</b></a></td>
-      <td><a href="https://github.com/uaich/AutoMATA/commit/ca3fd7f5a01b41196dd4bd4adf35a56f4d3c24c7"><code>ca3fd7f</code></a> add a dashboard</td>
-      <td align="right" nowrap="nowrap"><sub>Dec 29, 2026</sub></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/uaich/AutoMATA"><b>AutoMATA</b></a></td>
-      <td><a href="https://github.com/uaich/AutoMATA/commit/c8a96972978919381696c939aa056ea64120b22a"><code>c8a9697</code></a> feat(onboarding): add first-time 4-question signup onboarding flow</td>
-      <td align="right" nowrap="nowrap"><sub>Dec 28, 2026</sub></td>
     </tr>
     <tr>
       <td><a href="https://github.com/uaich/ai-eng-portfolio"><b>ai-eng-portfolio</b></a></td>
@@ -333,7 +333,7 @@
   </tbody>
 </table>
 
-<p align="center"><sub>Auto-updated every 24h via GitHub Actions &nbsp;•&nbsp; Tracking <b>182</b> commits across <b>8</b> repositories (<b>32</b> private)</sub></p>
+<p align="center"><sub>Auto-updated every 24h via GitHub Actions &nbsp;•&nbsp; Tracking <b>185</b> commits across <b>8</b> repositories (<b>32</b> private)</sub></p>
 <!-- RECENT_COMMITS:END -->
 
 ---
